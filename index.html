@@ -62,6 +62,8 @@ figcaption{font-family:Parisienne,cursive;font-size:1.5rem}
 @keyframes bloom{from{transform:scale(0) rotate(-60deg)}}
 @media (prefers-reduced-motion:reduce){.bl{animation:none}}
 </style>
+<style>
+</style>
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -147,9 +149,9 @@ const jar=document.getElementById('jar');
 jar.onclick=()=>document.getElementById('why').click();
 document.getElementById('why').onclick=()=>{document.getElementById('reason').textContent=reasons[n++%reasons.length]};
 const quiz=[
-['Who does Iris love the most?',['Anya','Anya','Anya'],[0,1,2]],
-['What’s the first song Iris posted you to on her IG story?',['Bags by Clairo','Mystery Girl','Come and Get Your Love'],[1]],
-['Would you interlock toes wit me bebe?',['Yes','No'],[0]]];
+['Okayy, who does Iris love the mostt?',['Anya','Anya','Anya'],[0,1,2]],
+['What’s the first song Iris posted u to on her igs?',['Bags by Clairo','Mystery girl','Come and get your love'],[1]],
+['Would u interlock toes wit me, bebe?',['Yes','No'],[0]]];
 let at=0;
 function ask(){
   const [q,o,ok]=quiz[at],box=document.getElementById('opts');
@@ -159,7 +161,7 @@ function ask(){
     if(!ok.includes(i)){say.textContent='Nuh uh, try again bebe';return}
     say.textContent='';
     if(++at<quiz.length){ask();return}
-    document.getElementById('q').textContent='';box.textContent='';say.textContent='yaay toes date mwah ♥️';
+    document.getElementById('q').textContent='';box.textContent='';say.textContent='Yaay, toes date, mwah ♥️';
     setTimeout(()=>{document.getElementById('bouquet').hidden=false;burst()},2000);
   };box.appendChild(k)});
 }
